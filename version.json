@@ -1,0 +1,12 @@
+﻿{
+  "versionCode": 100006,
+  "versionName": "1.4.0",
+  "downloadUrl": "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.0/RS-Launcher-v1.4.0-Universal.apk",
+  "sha256": "2cd27b0a49cd0dc68231b313c20508220fd4e8f75a6f19c17817ea942a011ac8",
+  "arm64Url": "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.0/RS-Launcher-v1.4.0-arm64.apk",
+  "arm64Sha256": "36f3c80163fda67e312fe6906208d062d537df27ac6e9f86d058b349add41eea",
+  "universalUrl": "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.0/RS-Launcher-v1.4.0-Universal.apk",
+  "universalSha256": "2cd27b0a49cd0dc68231b313c20508220fd4e8f75a6f19c17817ea942a011ac8",
+  "forceUpdate": false,
+  "changelog": "- Faster Minecraft launch: smart integrity & mod-scan caching, balanced JVM startup heap, zero-fork SoC detection, deferred Discord native init\n- Higher mobile FPS: 128 MB MobileGlues GLSL shader cache, disabled GL timer stalls, automatic G1GC + 256M CodeCache tuning, removed CPU clock throttling\n- Fixed 11 custom control editor crashes & glitches (silent save loss, oversized drag crash, snap jump, bottom toolbar overlap, notch MenuBox race, slider/numeric input bugs)\n- Security hardening: HTTPS-only network policy (loopback-only local auth), GitHub Actions release signing secrets\n- New 1-tap in-app auto-updater with mandatory SHA-256 verification"
+}
