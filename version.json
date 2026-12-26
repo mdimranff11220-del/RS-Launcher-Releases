@@ -1,12 +1,12 @@
 {
-  "versionCode": 100006,
-  "versionName": "1.4.0",
-  "downloadUrl": "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.0/RS-Launcher-v1.4.0-Universal.apk",
-  "sha256": "2cd27b0a49cd0dc68231b313c20508220fd4e8f75a6f19c17817ea942a011ac8",
-  "arm64Url": "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.0/RS-Launcher-v1.4.0-arm64.apk",
-  "arm64Sha256": "36f3c80163fda67e312fe6906208d062d537df27ac6e9f86d058b349add41eea",
-  "universalUrl": "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.0/RS-Launcher-v1.4.0-Universal.apk",
-  "universalSha256": "2cd27b0a49cd0dc68231b313c20508220fd4e8f75a6f19c17817ea942a011ac8",
+  "versionCode": 100007,
+  "versionName": "1.4.1",
+  "downloadUrl": "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.1/RS-Launcher-v1.4.1-Universal.apk",
+  "sha256": "d4ed89cd5c49652c6b9f1a855eceb160829d4c79db403726d38062689bc44cc6",
+  "arm64Url": "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.1/RS-Launcher-v1.4.1-arm64-v8a.apk",
+  "arm64Sha256": "4696da528a9ce78bea15470ee99cf3fd50a59f0b48c8a715aab7a11cbc534ab2",
+  "universalUrl": "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.1/RS-Launcher-v1.4.1-Universal.apk",
+  "universalSha256": "d4ed89cd5c49652c6b9f1a855eceb160829d4c79db403726d38062689bc44cc6",
   "forceUpdate": false,
-  "changelog": "- Faster Minecraft launch: smart integrity & mod-scan caching, balanced JVM startup heap, zero-fork SoC detection, deferred Discord native init\n- Higher mobile FPS: 128 MB MobileGlues GLSL shader cache, disabled GL timer stalls, automatic G1GC + 256M CodeCache tuning, removed CPU clock throttling\n- Fixed 11 custom control editor crashes & glitches (silent save loss, oversized drag crash, snap jump, bottom toolbar overlap, notch MenuBox race, slider/numeric input bugs)\n- Security hardening: HTTPS-only network policy (loopback-only local auth), GitHub Actions release signing secrets\n- New 1-tap in-app auto-updater with mandatory SHA-256 verification"
+  "changelog": "- Live 512x512 Royal SMP logo in Discord Rich Presence\n- Auto-free launcher video/blur caches on game launch + RAM-tiered MobileGlues GLSL cache (96-512 MB) & smart GPU auto-renderer\n- Upgraded 1-tap FPS pack (added Dynamic FPS + safe ImmediatelyFast defaults) & Low-Heat / Eco 60 FPS mode\n- New My saved custom wallpaper & live video gallery with cached thumbnails + Mute & 0-100% Volume slider\n- 14+ stability, security & control fixes (fail-closed SHA-256 updater, multi-process crash fallback, Android 16 control path fix, Control Editor resize safety)"
 }
