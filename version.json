@@ -1,12 +1,16 @@
 {
-  "versionCode": 100008,
-  "versionName": "1.4.2",
-  "downloadUrl": "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.2/RS-Launcher-v1.4.2-Universal.apk",
-  "sha256": "c7898ac2175f50feeae245eecd1b1f6ab6a4d219c0ca7255f9a3d97d6aac7a9f",
-  "arm64Url": "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.2/RS-Launcher-v1.4.2-arm64-v8a.apk",
-  "arm64Sha256": "a334738b2a5f15ae81ba8af0add35a643d7450fcc9acd9b251fc106234f2d83c",
-  "universalUrl": "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.2/RS-Launcher-v1.4.2-Universal.apk",
-  "universalSha256": "c7898ac2175f50feeae245eecd1b1f6ab6a4d219c0ca7255f9a3d97d6aac7a9f",
-  "forceUpdate": false,
-  "changelog": "- MojoLauncher-style easy Control Import, Export & Share (Home Edit HUD, Control Manager & inside Control Editor)\n- Supports MojoLauncher v9 ZIP-wrapped & plain .json imports with real filenames & auto-activation\n- Export or Share any layout as RS / Zalith 2 (.json) OR MojoLauncher / Pojav v9 (.json) to Storage or WhatsApp/Discord/Telegram\n- Open .json control files directly from Telegram, WhatsApp, Discord & Files via Open With / Share to RS Launcher\n- Fixed Android 16 FileProvider share & Create/Copy layout storage fallback"
+  "versionCode": 100009,
+  "versionName": "1.4.3",
+  "releaseDate": "2026-12-27",
+  "mandatory": false,
+  "arm64Url": "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.3/RS-Launcher-v1.4.3-arm64-v8a.apk",
+  "arm64Sha256": "1283e17a5f24765ba34153696c6e8d6646a1b33a6142389ae194ad608ab0a5e3",
+  "universalUrl": "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.3/RS-Launcher-v1.4.3-Universal.apk",
+  "universalSha256": "ff1f1e617bcb54b2ea7468db477d065ba4e7fa5401702b91cf90c0f8eaae6c7d",
+  "changelog": [
+    "Flat game-native loading splash with RS LAUNCHER wordmark, ~9 Hz live JVM log ticker, MM:SS timer, View log, Cancel launch, and non-conflicting menu + Show controls toggle",
+    "Keep guiScale:0 (Auto) in options.txt and raise Low-Heat / Eco 60 FPS render scale cap to 80% for crisp HUD proportions",
+    "Fixed all 7 UI issues: Settings tab desync, Version subtitle formatting, Backgrounds flicker & Custom image label, Home marquee fade/clip, Servers modal truncation, FPS Mods concise progress/toast, and in-app landscape .jar mod importer",
+    "Bundled 5 offline Royal SMP wallpapers, servers.dat sync with colored MOTDs, and Discord Rich Presence voice-chat fix"
+  ]
 }

@@ -5,41 +5,50 @@
 <h1 align="center">RS Launcher</h1>
 
 <p align="center">
-  An Android launcher for Minecraft: Java Edition, tuned for Royal SMP Bangladesh and everyday phones.<br />
-  <small>Unofficial modified version based on <a href="https://github.com/ZalithLauncher/ZalithLauncher2">Zalith Launcher 2</a> (GPL-3.0).</small>
+  Fast, mobile-first Android Minecraft: Java Edition launcher built for <strong>Royal SMP Bangladesh</strong> (<code>play.royallsmp.net</code>).<br />
+  <small>Unofficial modified version forked from <a href="https://github.com/ZalithLauncher/ZalithLauncher2">Zalith Launcher 2</a> (GPL-3.0).</small>
 </p>
 
 <p align="center">
-  <a href="https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/tag/v1.4.1">Download v1.4.1</a> ·
+  <a href="https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/latest">Download v1.4.3 (Latest)</a> ·
+  <a href="https://discord.gg/9xVfSG9KsF">Royal SMP Discord</a> ·
+  <a href="#supported-versions">Supported Versions</a> ·
   <a href="#how-it-compares">How it compares</a> ·
-  <a href="#what-we-changed">What we changed</a> ·
   <a href="#faq">FAQ</a> ·
   <a href="#credits">Credits</a>
 </p>
 
 ---
 
-RS Launcher is the launcher we maintain for **Royal SMP Bangladesh** (`play.royallsmp.net`). It runs Minecraft: Java Edition on Android and comes pre-configured with renderer presets, FPS mods, and Pojav/Mojo control import fixes so players spend less time digging through settings and more time playing.
+RS Launcher is the launcher we maintain for **Royal SMP Bangladesh** (`play.royallsmp.net`). It runs Minecraft: Java Edition on Android and ships pre-configured with GPU-aware renderer presets, one-tap FPS mods, a flat game-native loading splash, MojoLauncher/Pojav HUD control import & export, and in-place SHA-256 updates so players spend less time fighting settings and more time playing.
 
-This is the **public releases repository**. APKs, update metadata (`version.json`), and wallpaper catalogs live here.
+This is the **public releases repository**. Verified APKs, live update metadata (`version.json`), and wallpaper catalogs (`wallpapers.json`) live here.
 
-## Download
+## Download & In-Place Update
 
-Latest release: **[v1.4.1](https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/tag/v1.4.1)**
+Latest release: **[v1.4.3 (`Releases → Latest`)](https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/latest)**
 
-| File | Size | Who should pick it |
+| File | Size | Package / Target |
 | :--- | :--- | :--- |
-| [RS-Launcher-v1.4.1-arm64-v8a.apk](https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.1/RS-Launcher-v1.4.1-arm64-v8a.apk) | 178.68 MB | **Recommended.** Works on almost every Android phone made in the last 5-6 years. |
-| [RS-Launcher-v1.4.1-Universal.apk](https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.1/RS-Launcher-v1.4.1-Universal.apk) | 362.30 MB | Only use this if the `arm64-v8a` APK refuses to install on an older 32-bit device. |
+| [RS-Launcher-v1.4.3-arm64-v8a.apk](https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.3/RS-Launcher-v1.4.3-arm64-v8a.apk) | 179.18 MB | **Recommended.** Standard 64-bit (`arm64-v8a`) release APK for modern Android phones (`com.royalsmp.rslauncher`). |
+| [RS-Launcher-v1.4.3-Universal.apk](https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.3/RS-Launcher-v1.4.3-Universal.apk) | 362.79 MB | All-ABI fallback (`arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`) for 32-bit devices or emulators (`com.royalsmp.rslauncher`). |
+| [RS-Launcher-v1.4.3-debug-arm64.apk](https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.3/RS-Launcher-v1.4.3-debug-arm64.apk) | 215.30 MB | Optional side-by-side tester build (`RS Launcher Debug` / `com.royalsmp.rslauncher.debug`); upgrades in place over `v1.4.1-debug` / `v1.4.2-debug`. |
 
-**Checksums (SHA-256)**
+**Verified Checksums (SHA-256)**
 
 ```text
-4696da528a9ce78bea15470ee99cf3fd50a59f0b48c8a715aab7a11cbc534ab2  RS-Launcher-v1.4.1-arm64-v8a.apk
-d4ed89cd5c49652c6b9f1a855eceb160829d4c79db403726d38062689bc44cc6  RS-Launcher-v1.4.1-Universal.apk
+1283e17a5f24765ba34153696c6e8d6646a1b33a6142389ae194ad608ab0a5e3  RS-Launcher-v1.4.3-arm64-v8a.apk
+ff1f1e617bcb54b2ea7468db477d065ba4e7fa5401702b91cf90c0f8eaae6c7d  RS-Launcher-v1.4.3-Universal.apk
+b579b312dfa73eb0146219c05a8789a1f2a9d82843c2a78456dbc8223e0755f1  RS-Launcher-v1.4.3-debug-arm64.apk
 ```
 
-Requires Android 8.0 or newer. The in-app updater checks these SHA-256 hashes before installing any update and refuses mismatched files.
+Official releases from `v1.4.1` onward share the exact same signing key and verify SHA-256 checksums before installing, so in-app and manual APK updates upgrade cleanly without losing worlds, mods, accounts, or HUD layouts.
+
+## Supported Versions
+
+- **Minecraft: Java Edition:** **`1.21.x – 26.x`** (Fabric, Vanilla, Forge, NeoForge); legacy **`1.8 – 1.20.x`** also supported via auto-selected `GL4ES` / `NG-GL4ES`.
+- **Android OS:** **`Android 9+`** (`minSdk 26` / Android 8.0+ compatible; actively tested on **`Android 16`**).
+- **Render / Eco Scale:** **`65%–80%`** Low-Heat Eco to **`100%`** Native — **`80%` Eco 60 FPS** with **`guiScale:0` (Auto)** is recommended for crisp HUD proportions and cool phone temperatures.
 
 ## How it compares
 
@@ -49,50 +58,52 @@ Instead of making up fake FPS numbers, here is an honest look at built-in defaul
   <img src="docs/comparison.png" alt="RS Launcher vs Zalith Launcher 2 and PojavLauncher feature scale" width="100%" />
 </p>
 
-- **Where RS Launcher is stronger:** One-tap FPS mod setup (`Sodium`, `ImmediatelyFast`, `Lithium`, `FerriteCore`, `EntityCulling`, `Dynamic FPS`), GPU × MC version auto-renderer defaults, `Eco 60 FPS` and memory cleanup before launch, Pojav/Mojo JSON control import fixes, offline Minecraft wallpapers with video audio control, and built-in Royal SMP status + Discord Rich Presence.
+- **Where RS Launcher is stronger:** Flat game-native loading splash with live JVM log ticker, one-tap FPS mod stack (`Sodium`, `ImmediatelyFast`, `Lithium`, `FerriteCore`, `EntityCulling`, `Dynamic FPS`), GPU × MC version auto-renderer defaults, `Eco 60 FPS` (`80%` scale + `guiScale:0` Auto), MojoLauncher/Pojav HUD control import/export/share, offline Minecraft wallpapers with video audio control, in-app landscape `.jar` mod importer, and built-in Royal SMP status + Discord Rich Presence.
 - **Where upstream launchers are ahead:** Both Zalith Launcher 2 and PojavLauncher have a longer release history, much larger global communities, and wider language translation coverage.
 
-## What we changed
+## Key Features & What's New in v1.4.3
 
-- **Auto renderer selection:** Picks between `GL4ES`, `NG-GL4ES`, and `MobileGlues` based on your phone's GPU (Adreno, Mali, PowerVR, Xclipse) and the Minecraft version you are launching, with RAM-aware GLSL cache sizing.
-- **One-tap FPS pack:** Installs a clean Fabric performance setup (`Sodium`, `ImmediatelyFast`, `Lithium`, `FerriteCore`, `EntityCulling`, and `Dynamic FPS`), plus a `Low-Heat / Eco 60 FPS` option for phones that heat up quickly.
-- **Pojav / Mojo control JSON importer:** Imports older and newer control layouts (`editorVersion` 8 to 12), fixes broken joystick sizes from exported `Smooth*.json` presets, and scales buttons properly to phone screens.
-- **Royal SMP ready:** Pins `play.royallsmp.net` with live server status, favicons, MOTD colors, and Discord Rich Presence.
-- **Custom backgrounds:** Supports local images, looping videos (with mute and volume control, auto-muted in game), and 5 built-in Minecraft themes that work offline.
-- **Lower memory overhead:** Frees background video and image caches before starting Minecraft, removes forced full GC pauses during gameplay, and tunes JVM defaults for 4 GB+ devices.
+- **Flat Game-Native Loading Splash:** Replaces the old centered modal with a full-bleed matte `#0C0E12` launch screen featuring the `RS LAUNCHER` wordmark, deduplicated `MC / Loader / Renderer` subtitle, flat `4dp` warm-gold progress bar, `~9 Hz` live JVM log ticker (`GameLogHub` ring buffer), `MM:SS` timer, `View log`, `Cancel launch` (kills launching JVM cleanly), smooth `220ms` fade-out on frame 1, and non-conflicting top-left `≡` menu with manual `Show controls` toggle.
+- **Auto GUI Scale (`guiScale:0`) & Eco 80% Scale:** Keeps `guiScale:0` (Auto) in `options.txt` and raises the `Low-Heat / Eco 60 FPS` scale cap to `80%` so in-game buttons stay sharp and properly proportioned.
+- **MojoLauncher / Pojav Control Import, Export & Share:** Import plain `.json` or MojoLauncher v9 ZIP-wrapped `.json` layouts (`editorVersion` 8–12) and export/share layouts as RS Native or MojoLauncher v9 `.json`.
+- **Custom Backgrounds & Landscape Mod Importer:** 5 bundled offline Minecraft wallpapers (`Aurora Mountains`, `Cozy Cabin`, `Sunlit Garden`, `Blossom Pond`, `Meadow Cottage`) with preloaded thumbnails (zero black flash), `Custom image` / `Custom video` labels, video mute + volume slider, and an in-app landscape `.jar` mod browser that avoids system-picker portrait flips.
+- **Royal SMP Quick-Join & Live Servers Modal:** Pinned `play.royallsmp.net` with `servers.dat` merge, colored MOTDs, cached favicons, smooth fading Home marquee, and Discord Rich Presence.
 
-## Quick setup
+## Quick Setup
 
-1. Download and install the **`arm64-v8a`** APK above.
-2. Open RS Launcher and let the first-time components finish unpacking.
-3. Add your account, pick your Minecraft version, and tap **Play**.
-4. Optional: tap **FPS mods** on the home bar to install the performance pack, or **Import JSON** if you already have a control layout from PojavLauncher.
-5. Join Royal SMP at **`play.royallsmp.net`** (Java Edition).
+1. Download and install **`RS-Launcher-v1.4.3-arm64-v8a.apk`** from **[Releases → Latest](https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/latest)**.
+2. Open RS Launcher and let first-time components finish unpacking.
+3. Add your Microsoft or offline account, pick your Minecraft version (e.g. Fabric `1.21.x` or `26.1.2`), and tap **Play**.
+4. Optional: tap **FPS mods** on the Home bar to install the performance pack, or **Import JSON** / **Edit HUD → Export / Share HUD** to move layouts with MojoLauncher/PojavLauncher.
+5. Join **Royal SMP Bangladesh** at **`play.royallsmp.net`** (Java Edition).
+
+## Community, Support & Bug Reports
+
+- **Official Royal SMP Discord:** https://discord.gg/9xVfSG9KsF
+- **Server IP (Java Edition):** `play.royallsmp.net`
+
+If something crashes or looks broken, report it in the Royal SMP Discord or open an issue here with:
+- Your phone model, RAM, and Android version
+- Launcher version (e.g., `v1.4.3`)
+- Minecraft version and loader (Vanilla, Fabric, Forge, NeoForge)
+- Renderer selected and a screenshot or `mclo.gs` crash log
 
 ## FAQ
 
 **Why does it say "App not installed" when I update?**
-Your old copy was probably signed with a different key (for example, a debug test build). Back up your worlds or control JSONs first, uninstall the old app, then install the official APK from Releases. Official releases from `v1.4.1` onward share the same signing key so normal updates work over each other.
+Your previous copy was likely signed with a different key (for example, an early unsigned or third-party build). Back up your worlds or control JSONs first, uninstall the old app, then install the official APK from Releases. Official releases from `v1.4.1` onward share the same signing key so updates install cleanly in place.
 
 **Which renderer should I pick?**
-Leave it on **Auto** unless a specific mod or shader tells you otherwise. For reference:
-- Adreno / Xclipse: `GL4ES` on `1.8-1.16.5`, `MobileGlues` on `1.17+` and `26.x`.
-- Mali / low-end / unknown GPU: `GL4ES` on `1.8-1.16.5`, `NG-GL4ES` on `1.17-1.20.4`, `MobileGlues` on `1.20.5+` and `26.x`.
-- PowerVR: `GL4ES` on `1.8-1.21.4`, `MobileGlues` on `1.21.5+` and `26.x`.
+Leave it on **Auto** unless a specific mod or shader tells you otherwise:
+- Adreno / Xclipse: `GL4ES` on `1.8–1.16.5`, `MobileGlues` on `1.17+` and `26.x`.
+- Mali / low-end / unknown GPU: `GL4ES` on `1.8–1.16.5`, `NG-GL4ES` on `1.17–1.20.4`, `MobileGlues` on `1.20.5+` and `26.x`.
+- PowerVR: `GL4ES` on `1.8–1.21.4`, `MobileGlues` on `1.21.5+` and `26.x`.
 
 **My phone lags or gets hot on 4 GB RAM.**
-Use the `arm64-v8a` build, enable the one-tap **FPS mods** pack, turn on `Low-Heat / Eco 60 FPS`, and lower render distance to 6-8 chunks.
+Use the `arm64-v8a` build, install the one-tap **FPS mods** pack, turn on **`Low-Heat / Eco 60 FPS`**, and keep render distance at `6` chunks.
 
 **Is this the official Zalith Launcher?**
 No. RS Launcher is an unofficial modified version maintained separately for Royal SMP Bangladesh. Please do not report RS Launcher bugs to the Zalith Launcher 2 maintainers.
-
-## Reporting bugs
-
-If something crashes or looks broken, open an issue in this repository with:
-- Your phone model, RAM, and Android version
-- Launcher version (for example `v1.4.1`)
-- Minecraft version and loader (Vanilla, Fabric, Forge, NeoForge)
-- Renderer selected and a short screenshot or crash log if you have one
 
 ## Credits
 
@@ -101,7 +112,7 @@ If something crashes or looks broken, open an issue in this repository with:
 - **`saroarshuvo71`** (`shuvosaroar7-code`)
 
 **Upstream Projects**
-- **[Zalith Launcher 2](https://github.com/ZalithLauncher/ZalithLauncher2)** by MovTery and contributors (GPL-3.0). RS Launcher is an unofficial modified version based on this project.
+- **[Zalith Launcher 2](https://github.com/ZalithLauncher/ZalithLauncher2)** by **MovTery and contributors** (`GPL-3.0`). RS Launcher is an unofficial modified version based on this project.
 - **PojavLauncher** for the core Java Edition launching engine on Android.
 
 **Key Open-Source Libraries**
