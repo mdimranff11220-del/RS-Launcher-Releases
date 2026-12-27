@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/latest">Download v1.4.3 (Latest)</a> ·
+  <a href="https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/latest">Download v1.4.4 (Latest)</a> ·
   <a href="https://discord.gg/9xVfSG9KsF">Royal SMP Discord</a> ·
   <a href="#supported-versions">Supported Versions</a> ·
   <a href="#how-it-compares">How it compares</a> ·
@@ -26,20 +26,20 @@ This is the **public releases repository**. Verified APKs, live update metadata 
 
 ## Download & In-Place Update
 
-Latest release: **[v1.4.3 (`Releases → Latest`)](https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/latest)**
+Latest release: **[v1.4.4 (`Releases → Latest`)](https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/latest)**
 
 | File | Size | Package / Target |
 | :--- | :--- | :--- |
-| [RS-Launcher-v1.4.3-arm64-v8a.apk](https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.3/RS-Launcher-v1.4.3-arm64-v8a.apk) | 179.18 MB | **Recommended.** Standard 64-bit (`arm64-v8a`) release APK for modern Android phones (`com.royalsmp.rslauncher`). |
-| [RS-Launcher-v1.4.3-Universal.apk](https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.3/RS-Launcher-v1.4.3-Universal.apk) | 362.79 MB | All-ABI fallback (`arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`) for 32-bit devices or emulators (`com.royalsmp.rslauncher`). |
-| [RS-Launcher-v1.4.3-debug-arm64.apk](https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.3/RS-Launcher-v1.4.3-debug-arm64.apk) | 215.30 MB | Optional side-by-side tester build (`RS Launcher Debug` / `com.royalsmp.rslauncher.debug`); upgrades in place over `v1.4.1-debug` / `v1.4.2-debug`. |
+| [RS-Launcher-v1.4.4-arm64-v8a.apk](https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.4/RS-Launcher-v1.4.4-arm64-v8a.apk) | 179.20 MB | **Recommended.** Standard 64-bit (`arm64-v8a`) release APK for modern Android phones (`com.royalsmp.rslauncher`). |
+| [RS-Launcher-v1.4.4-Universal.apk](https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.4/RS-Launcher-v1.4.4-Universal.apk) | 362.81 MB | All-ABI fallback (`arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`) for 32-bit devices or emulators (`com.royalsmp.rslauncher`). |
+| [RS-Launcher-v1.4.4-debug-arm64.apk](https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.4/RS-Launcher-v1.4.4-debug-arm64.apk) | 214.77 MB | Optional side-by-side tester build (`RS Launcher Debug` / `com.royalsmp.rslauncher.debug`); upgrades in place over earlier debug builds signed with the same key. |
 
 **Verified Checksums (SHA-256)**
 
 ```text
-1283e17a5f24765ba34153696c6e8d6646a1b33a6142389ae194ad608ab0a5e3  RS-Launcher-v1.4.3-arm64-v8a.apk
-ff1f1e617bcb54b2ea7468db477d065ba4e7fa5401702b91cf90c0f8eaae6c7d  RS-Launcher-v1.4.3-Universal.apk
-b579b312dfa73eb0146219c05a8789a1f2a9d82843c2a78456dbc8223e0755f1  RS-Launcher-v1.4.3-debug-arm64.apk
+c458c128eb8df36a948dd6362a8559c2bc3665cc4525ab92ccbd9146549db487  RS-Launcher-v1.4.4-arm64-v8a.apk
+8febc81669f3057a2b7f130d08ba7247beeb9c96d91f2e58a6b3ad4a71356d28  RS-Launcher-v1.4.4-Universal.apk
+19bd684a268e354e82f6bf26694e98bb29d56052e07c5b5defd06a920c2079c3  RS-Launcher-v1.4.4-debug-arm64.apk
 ```
 
 Official releases from `v1.4.1` onward share the exact same signing key and verify SHA-256 checksums before installing, so in-app and manual APK updates upgrade cleanly without losing worlds, mods, accounts, or HUD layouts.
@@ -61,8 +61,13 @@ Instead of making up fake FPS numbers, here is an honest look at built-in defaul
 - **Where RS Launcher is stronger:** Flat game-native loading splash with live JVM log ticker, one-tap FPS mod stack (`Sodium`, `ImmediatelyFast`, `Lithium`, `FerriteCore`, `EntityCulling`, `Dynamic FPS`), GPU × MC version auto-renderer defaults, `Eco 60 FPS` (`80%` scale + `guiScale:0` Auto), MojoLauncher/Pojav HUD control import/export/share, offline Minecraft wallpapers with video audio control, in-app landscape `.jar` mod importer, and built-in Royal SMP status + Discord Rich Presence.
 - **Where upstream launchers are ahead:** Both Zalith Launcher 2 and PojavLauncher have a longer release history, much larger global communities, and wider language translation coverage.
 
-## Key Features & What's New in v1.4.3
+## Key Features & What's New in v1.4.4
 
+- **Vivid Home Wallpaper:** True-color decoding with lighter, targeted scrims and natural framing on 20:9 phones.
+- **Swipeable Server Selector:** Swipe between pinned `play.royallsmp.net` (Royal SMP), your saved / `servers.dat` servers, and Main Menu; **Play** launches the selected one.
+- **Safer Updates:** Falls back to the GitHub Releases API with SHA-256 verification and shows full error messages.
+- **Loader-Safe FPS Mods:** Fabric / Quilt / Forge / NeoForge aware (Vanilla is never modified), with compatible Iris + Sodium pinning for `26.1.2` Fabric.
+- **Recommended Setup:** One-tap `26.1.2` Fabric setup when no version is installed, plus RAM guardrails for 4 / 6 / 8 GB phones.
 - **Flat Game-Native Loading Splash:** Replaces the old centered modal with a full-bleed matte `#0C0E12` launch screen featuring the `RS LAUNCHER` wordmark, deduplicated `MC / Loader / Renderer` subtitle, flat `4dp` warm-gold progress bar, `~9 Hz` live JVM log ticker (`GameLogHub` ring buffer), `MM:SS` timer, `View log`, `Cancel launch` (kills launching JVM cleanly), smooth `220ms` fade-out on frame 1, and non-conflicting top-left `≡` menu with manual `Show controls` toggle.
 - **Auto GUI Scale (`guiScale:0`) & Eco 80% Scale:** Keeps `guiScale:0` (Auto) in `options.txt` and raises the `Low-Heat / Eco 60 FPS` scale cap to `80%` so in-game buttons stay sharp and properly proportioned.
 - **MojoLauncher / Pojav Control Import, Export & Share:** Import plain `.json` or MojoLauncher v9 ZIP-wrapped `.json` layouts (`editorVersion` 8–12) and export/share layouts as RS Native or MojoLauncher v9 `.json`.
@@ -71,7 +76,7 @@ Instead of making up fake FPS numbers, here is an honest look at built-in defaul
 
 ## Quick Setup
 
-1. Download and install **`RS-Launcher-v1.4.3-arm64-v8a.apk`** from **[Releases → Latest](https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/latest)**.
+1. Download and install **`RS-Launcher-v1.4.4-arm64-v8a.apk`** from **[Releases → Latest](https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/latest)**.
 2. Open RS Launcher and let first-time components finish unpacking.
 3. Add your Microsoft or offline account, pick your Minecraft version (e.g. Fabric `1.21.x` or `26.1.2`), and tap **Play**.
 4. Optional: tap **FPS mods** on the Home bar to install the performance pack, or **Import JSON** / **Edit HUD → Export / Share HUD** to move layouts with MojoLauncher/PojavLauncher.
@@ -84,7 +89,7 @@ Instead of making up fake FPS numbers, here is an honest look at built-in defaul
 
 If something crashes or looks broken, report it in the Royal SMP Discord or open an issue here with:
 - Your phone model, RAM, and Android version
-- Launcher version (e.g., `v1.4.3`)
+- Launcher version (e.g., `v1.4.4`)
 - Minecraft version and loader (Vanilla, Fabric, Forge, NeoForge)
 - Renderer selected and a screenshot or `mclo.gs` crash log
 

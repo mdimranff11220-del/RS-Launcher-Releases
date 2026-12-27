@@ -1,16 +1,19 @@
 {
-  "versionCode": 100009,
-  "versionName": "1.4.3",
-  "releaseDate": "2026-12-27",
-  "mandatory": false,
-  "arm64Url": "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.3/RS-Launcher-v1.4.3-arm64-v8a.apk",
-  "arm64Sha256": "1283e17a5f24765ba34153696c6e8d6646a1b33a6142389ae194ad608ab0a5e3",
-  "universalUrl": "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.3/RS-Launcher-v1.4.3-Universal.apk",
-  "universalSha256": "ff1f1e617bcb54b2ea7468db477d065ba4e7fa5401702b91cf90c0f8eaae6c7d",
-  "changelog": [
-    "Flat game-native loading splash with RS LAUNCHER wordmark, ~9 Hz live JVM log ticker, MM:SS timer, View log, Cancel launch, and non-conflicting menu + Show controls toggle",
-    "Keep guiScale:0 (Auto) in options.txt and raise Low-Heat / Eco 60 FPS render scale cap to 80% for crisp HUD proportions",
-    "Fixed all 7 UI issues: Settings tab desync, Version subtitle formatting, Backgrounds flicker & Custom image label, Home marquee fade/clip, Servers modal truncation, FPS Mods concise progress/toast, and in-app landscape .jar mod importer",
-    "Bundled 5 offline Royal SMP wallpapers, servers.dat sync with colored MOTDs, and Discord Rich Presence voice-chat fix"
-  ]
+    "versionCode":  100010,
+    "versionName":  "1.4.4",
+    "releaseDate":  "2026-12-27",
+    "mandatory":  false,
+    "arm64Url":  "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.4/RS-Launcher-v1.4.4-arm64-v8a.apk",
+    "arm64Sha256":  "c458c128eb8df36a948dd6362a8559c2bc3665cc4525ab92ccbd9146549db487",
+    "universalUrl":  "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.4/RS-Launcher-v1.4.4-Universal.apk",
+    "universalSha256":  "8febc81669f3057a2b7f130d08ba7247beeb9c96d91f2e58a6b3ad4a71356d28",
+    "recommendedVersion":  "26.1.2",
+    "recommendedLoader":  "fabric",
+    "changelog":  [
+                      "Vivid true-color Home wallpaper with lighter scrims and natural framing on 20:9 phones",
+                      "Swipeable Home server selector: Royal SMP, saved servers and Main Menu",
+                      "Updater falls back to the GitHub Releases API (SHA-256 verified) and shows full error messages",
+                      "Loader-safe FPS mods (Fabric/Quilt/Forge/NeoForge; Vanilla untouched) with Iris + Sodium pinning for 26.1.2 Fabric",
+                      "Recommended setup (26.1.2, Fabric, Java 25, MobileGlues) when no version is installed, plus RAM guardrails for 4/6/8 GB phones"
+                  ]
 }
