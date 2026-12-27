@@ -1,19 +1,18 @@
 {
-    "versionCode":  100010,
-    "versionName":  "1.4.4",
-    "releaseDate":  "2026-12-27",
+    "versionCode":  100011,
+    "versionName":  "1.4.5",
+    "releaseDate":  "2026-12-28",
     "mandatory":  false,
-    "arm64Url":  "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.4/RS-Launcher-v1.4.4-arm64-v8a.apk",
-    "arm64Sha256":  "c458c128eb8df36a948dd6362a8559c2bc3665cc4525ab92ccbd9146549db487",
-    "universalUrl":  "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.4/RS-Launcher-v1.4.4-Universal.apk",
-    "universalSha256":  "8febc81669f3057a2b7f130d08ba7247beeb9c96d91f2e58a6b3ad4a71356d28",
+    "arm64Url":  "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.5/RS-Launcher-v1.4.5-arm64-v8a.apk",
+    "arm64Sha256":  "95cee5f3fd74ff54ea21f2f3f5485320f81e68afb9772b159c0fecfaad30de50",
+    "universalUrl":  "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.5/RS-Launcher-v1.4.5-Universal.apk",
+    "universalSha256":  "2ef72d0fa20ce1a82e461fabaf50e5199e1b544688fe04271d762927a5a5f1dd",
     "recommendedVersion":  "26.1.2",
     "recommendedLoader":  "fabric",
     "changelog":  [
-                      "Vivid true-color Home wallpaper with lighter scrims and natural framing on 20:9 phones",
-                      "Swipeable Home server selector: Royal SMP, saved servers and Main Menu",
-                      "Updater falls back to the GitHub Releases API (SHA-256 verified) and shows full error messages",
-                      "Loader-safe FPS mods (Fabric/Quilt/Forge/NeoForge; Vanilla untouched) with Iris + Sodium pinning for 26.1.2 Fabric",
-                      "Recommended setup (26.1.2, Fabric, Java 25, MobileGlues) when no version is installed, plus RAM guardrails for 4/6/8 GB phones"
+                      "Dual-mode control sections (RS / Zalith, Pojav, Mojo) on the single game input bridge with lossless raw Pojav/Mojo JSON \u0026 ZIP v9 support",
+                      "Easy-to-find non-destructive HUD sliders: Joystick Opacity (10-100%), Buttons/Keys Opacity, Joystick Size, Sensitivity, Deadzone, and Overall HUD Scale",
+                      "Strictly idempotent Optimize presets (Eco 80%, Balanced 90%, Quality 100% + 1-tap Restore 100%, Auto GUI) with zero repeated-tap scale drift",
+                      "Redesigned Obsidian Glass in-app Update Modal (#DFB454 brass-gold, version jump pill, scrollable numbered What\u0027s New, inline SHA-256 live download progress)"
                   ]
 }
