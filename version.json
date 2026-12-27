@@ -1,18 +1,18 @@
 {
-    "versionCode":  100011,
-    "versionName":  "1.4.5",
+    "versionCode":  100012,
+    "versionName":  "1.4.6",
     "releaseDate":  "2026-12-28",
     "mandatory":  false,
-    "arm64Url":  "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.5/RS-Launcher-v1.4.5-arm64-v8a.apk",
-    "arm64Sha256":  "95cee5f3fd74ff54ea21f2f3f5485320f81e68afb9772b159c0fecfaad30de50",
-    "universalUrl":  "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.5/RS-Launcher-v1.4.5-Universal.apk",
-    "universalSha256":  "2ef72d0fa20ce1a82e461fabaf50e5199e1b544688fe04271d762927a5a5f1dd",
+    "arm64Url":  "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.6/RS-Launcher-v1.4.6-arm64-v8a.apk",
+    "arm64Sha256":  "2536687b4b95b17ec327c43a53e51d01b9c319e7fe60283d55437d76a48e617c",
+    "universalUrl":  "https://github.com/mdimranff11220-del/RS-Launcher-Releases/releases/download/v1.4.6/RS-Launcher-v1.4.6-Universal.apk",
+    "universalSha256":  "26822b68eb860cc1e2c6a5c63d184bd3a49f04304aa2df9e690b1de73657467c",
     "recommendedVersion":  "26.1.2",
     "recommendedLoader":  "fabric",
     "changelog":  [
-                      "Dual-mode control sections (RS / Zalith, Pojav, Mojo) on the single game input bridge with lossless raw Pojav/Mojo JSON \u0026 ZIP v9 support",
-                      "Easy-to-find non-destructive HUD sliders: Joystick Opacity (10-100%), Buttons/Keys Opacity, Joystick Size, Sensitivity, Deadzone, and Overall HUD Scale",
-                      "Strictly idempotent Optimize presets (Eco 80%, Balanced 90%, Quality 100% + 1-tap Restore 100%, Auto GUI) with zero repeated-tap scale drift",
-                      "Redesigned Obsidian Glass in-app Update Modal (#DFB454 brass-gold, version jump pill, scrollable numbered What\u0027s New, inline SHA-256 live download progress)"
+                      "RS Classic (ZL1) bundled default layout with 360 sprint-lock joystick, pass-through combat keys, Tools drawer \u0026 true ZL1 swipeable finger-slide tracking",
+                      "Full-screen ZL1 Visual Control Editor directly from Home, Settings, and live in-game (drag with 8dp snap grid, add buttons/drawers/joysticks, 4 macro keys, colors, toggle/swipeable/pass-through, lossless raw JSON save)",
+                      "Clean RS Launcher player-facing control tabs (RS Native, RS Classic, Mojo) with preserved GPL-3.0 credits in Settings -\u003e About",
+                      "Seamless signed OTA in-place upgrade over v1.4.1-v1.4.5 with SHA-256 verification"
                   ]
 }
