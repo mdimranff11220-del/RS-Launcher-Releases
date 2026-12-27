@@ -1,4 +1,55 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "aurora_mountains",
+      "title": "Aurora Mountains",
+      "type": "image",
+      "thumbnailUrl": "https://raw.githubusercontent.com/mdimranff11220-del/RS-Launcher-Releases/main/wallpapers/aurora_mountains.jpg",
+      "mediaUrl": "https://raw.githubusercontent.com/mdimranff11220-del/RS-Launcher-Releases/main/wallpapers/aurora_mountains.jpg",
+      "sizeMb": 0.05,
+      "author": "Royal SMP",
+      "recommendedTier": "all"
+    },
+    {
+      "id": "cozy_cabin",
+      "title": "Cozy Cabin",
+      "type": "image",
+      "thumbnailUrl": "https://raw.githubusercontent.com/mdimranff11220-del/RS-Launcher-Releases/main/wallpapers/cozy_cabin.jpg",
+      "mediaUrl": "https://raw.githubusercontent.com/mdimranff11220-del/RS-Launcher-Releases/main/wallpapers/cozy_cabin.jpg",
+      "sizeMb": 0.05,
+      "author": "Royal SMP",
+      "recommendedTier": "all"
+    },
+    {
+      "id": "sunlit_garden",
+      "title": "Sunlit Garden",
+      "type": "image",
+      "thumbnailUrl": "https://raw.githubusercontent.com/mdimranff11220-del/RS-Launcher-Releases/main/wallpapers/sunlit_garden.jpg",
+      "mediaUrl": "https://raw.githubusercontent.com/mdimranff11220-del/RS-Launcher-Releases/main/wallpapers/sunlit_garden.jpg",
+      "sizeMb": 0.06,
+      "author": "Royal SMP",
+      "recommendedTier": "all"
+    },
+    {
+      "id": "blossom_pond",
+      "title": "Blossom Pond",
+      "type": "image",
+      "thumbnailUrl": "https://raw.githubusercontent.com/mdimranff11220-del/RS-Launcher-Releases/main/wallpapers/blossom_pond.jpg",
+      "mediaUrl": "https://raw.githubusercontent.com/mdimranff11220-del/RS-Launcher-Releases/main/wallpapers/blossom_pond.jpg",
+      "sizeMb": 0.06,
+      "author": "Royal SMP",
+      "recommendedTier": "all"
+    },
+    {
+      "id": "meadow_cottage",
+      "title": "Meadow Cottage",
+      "type": "image",
+      "thumbnailUrl": "https://raw.githubusercontent.com/mdimranff11220-del/RS-Launcher-Releases/main/wallpapers/meadow_cottage.jpg",
+      "mediaUrl": "https://raw.githubusercontent.com/mdimranff11220-del/RS-Launcher-Releases/main/wallpapers/meadow_cottage.jpg",
+      "sizeMb": 0.06,
+      "author": "Royal SMP",
+      "recommendedTier": "all"
+    }
+  ]
 }
